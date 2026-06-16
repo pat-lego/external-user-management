@@ -1,0 +1,24 @@
+{
+  "handler.name": "mock-sync",
+
+  "user.expirationTime": "1h",
+  "user.pathPrefix": "aem-external-auth-demo",
+  "user.autoMembership": [ ],
+  "user.propertyMapping": [
+    "profile/email=email",
+    "profile/givenName=firstName",
+    "profile/familyName=lastName"
+  ],
+  "user.membershipNestingDepth": 1,
+  "user.dynamicMembership": true,
+  "user.enforceDynamicMembership": false,
+  "user.disableMissing": true,
+
+  "group.expirationTime": "1d",
+  "group.pathPrefix": "aem-external-auth-demo",
+  "group.autoMembership": ["contributor"],
+  "group.propertyMapping":[
+    "profile/givenName=displayName"
+  ],
+  "group.dynamicGroups": true
+}

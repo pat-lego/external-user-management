@@ -1,0 +1,5 @@
+{
+  "idp.name": "mock-idp",
+  "sync.handlerName": "mock-sync",
+  "jaas.ranking": 150
+}

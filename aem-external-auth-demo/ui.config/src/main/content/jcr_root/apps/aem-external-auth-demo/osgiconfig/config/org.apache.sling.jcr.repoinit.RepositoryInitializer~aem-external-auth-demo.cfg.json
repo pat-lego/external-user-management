@@ -1,0 +1,18 @@
+{
+    "scripts": [
+        "create path (sling:OrderedFolder) /content/aem-external-auth-demo",
+        "create path (sling:Folder) /conf/aem-external-auth-demo",
+        "create path (sling:OrderedFolder) /content/dam/aem-external-auth-demo",
+        "create path (nt:unstructured) /content/dam/aem-external-auth-demo/jcr:content",
+        "set properties on /content/dam/aem-external-auth-demo/jcr:content\n  set cq:conf{String} to /conf/aem-external-auth-demo\n  set jcr:title{String} to \"AEM External Auth Demo\"\nend",
+        "set ACL for ext-content-authors (ACLOptions=ignoreMissingPrincipal)",
+        "  allow jcr:read on /,/content,/conf",
+        "  allow jcr:read,jcr:write on /content/aem-external-auth-demo",
+        "end",
+        "set ACL for ext-site-admins (ACLOptions=ignoreMissingPrincipal)",
+        "  allow jcr:read on /,/content,/conf",
+        "  allow jcr:read,jcr:write,jcr:modifyAccessControl on /content/aem-external-auth-demo",
+        "  allow jcr:read,rep:write on /conf/aem-external-auth-demo",
+        "end"
+    ]
+}

@@ -1,0 +1,4 @@
+{
+  "cacheExpiration": 3600000,
+  "cacheMaxStale": 1800000
+}
